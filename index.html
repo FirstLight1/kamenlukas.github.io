@@ -6,21 +6,22 @@
     <title>Lukas Kamen — Junior Web Developer</title>
     <meta
       name="description"
-      content="Lukas Kamen — junior web developer. Currently studying Applied Informatics and Automation at MTF STU (Slovak University of Technology)."
+      content="Lukas Kamen, junior web developer in Slovakia. Explore my web apps, browser extensions and desktop tools, or download my CV in English or Slovak."
     />
     <meta name="author" content="Lukas Kamen" />
     <meta property="og:title" content="Lukas Kamen — Junior Web Developer" />
     <meta
       property="og:description"
-      content="Junior web developer building practical tools end-to-end."
+      content="Lukas Kamen, junior web developer in Slovakia. Explore my web apps, browser extensions and desktop tools, or download my CV in English or Slovak."
     />
   
-    <meta property="og:image" content="https://kamenlukas.github.io/og-image.png" />
-    <meta property="og:url" content="https://kamenlukas.github.io" />
+    <meta property="og:image" content="https://lukaskamen.dev/images/og-image.png" />
+    <meta property="og:url" content="https://lukaskamen.dev/" />
+    <link rel="canonical" href="https://lukaskamen.dev/" />
 
     <link
       rel="icon"
-      type="image/svg+xml"
+      type="image/x-icon"
       href="favicon.ico"
     />
 
@@ -38,24 +39,23 @@
         <h1 class="name">Lukas Kamen</h1>
         <p class="role">Junior Web Developer</p>
         <p class="bio">
-          Web developer building practical tools end-to-end — from browser
-          extensions to deployed web apps. Currently studying Applied
-          Informatics and Automation at MTF STU (Slovak University of
-          Technology). Outside of class, tinkering with self-hosting on a
-          Raspberry Pi and a small VPS. Open to junior roles.
+          I build web apps, browser extensions and desktop tools. My projects
+          help collectors track trades and developers follow coding sessions
+          without switching windows. I study Applied Informatics and Automation
+          at MTF STU (Slovak University of Technology) and I’m open to junior roles.
         </p>
 
         <a href="CV/Lukas_Kamen_CV_EN.pdf" class="cv-link" download>
-          Download english CV <span aria-hidden="true">↓</span>
+          Download English CV <span aria-hidden="true">↓</span>
         </a>
         <a href="CV/Lukas_Kamen_CV_SK.pdf" class="cv-link" download>
-          Download slovak CV <span aria-hidden="true">↓</span>
+          Download Slovak CV <span aria-hidden="true">↓</span>
         </a>
 
         <ul class="bio__details">
           <li>
-            <span class="bio__details-label">Year</span>
-            <span>2nd year Bachelor&rsquo;s · graduating 2027</span>
+            <span class="bio__details-label">Degree</span>
+            <span>Bachelor’s · expected 2027</span>
           </li>
           <li>
             <span class="bio__details-label">Based</span>
@@ -79,10 +79,9 @@
             </figure>
             <h3 class="project__title">Cardmarket Auto-Login</h3>
             <p class="project__desc">
-              Chrome extension for one-click login to Cardmarket, with
-              locally-encrypted credential storage. AES-GCM encryption with
-              PBKDF2 key derivation; no data ever leaves the user's device.
-              Published on the Chrome Web Store.
+              A Chrome extension that signs users into Cardmarket in one click.
+              It stores credentials locally, encrypted with AES-GCM using a key
+              derived with PBKDF2. Available on the Chrome Web Store.
             </p>
             <ul class="project__tags">
               <li>JavaScript</li>
@@ -110,6 +109,25 @@
         <article class="project">
           <div class="project__no">02</div>
           <div class="project__body">
+            <h3 class="project__title">OpenCode Overlay</h3>
+            <p class="project__desc">
+              An always-on-top Windows app for OpenCode. Developers can follow agent progress, read conversations and send prompts while keeping their editor in view.
+            </p>
+            <ul class="project__tags">
+              <li>TypeScript</li>
+              <li>Rust</li>
+              <li>Tauri 2</li>
+              <li>Vite</li>
+            </ul>
+            <div class="project__links">
+              <a href="https://github.com/FirstLight1/agent-overlay" target="_blank" rel="noopener">Source <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="project__no">03</div>
+          <div class="project__body">
             <figure class="project__media">
               <img src="images/tradeTracker.webp" alt="TradeTracker web app dashboard" loading="lazy" />
             </figure>
@@ -128,11 +146,14 @@
               <li>JavaScript</li>
               <li>Deployment</li>
             </ul>
+            <div class="project__links">
+              <a href="https://github.com/FirstLight1/tradeTracker" target="_blank" rel="noopener">Source <span aria-hidden="true">↗</span></a>
+            </div>
           </div>
         </article>
 
         <article class="project">
-          <div class="project__no">03</div>
+          <div class="project__no">04</div>
           <div class="project__body">
             <figure class="project__media">
               <img src="images/pokemon-tcg-price-checker.webp" alt="Pokémon TCG Price Checker web app" loading="lazy" />
@@ -140,8 +161,8 @@
             <h3 class="project__title">Pokémon TCG Price Checker</h3>
             <p class="project__desc">
               Web app for searching Pokémon trading cards by name or set
-              number, with live price comparison across CardMarket (EU) and
-              TCGPlayer (US). Vanilla JS frontend with serverless functions
+              number, with live price comparison across Cardmarket (EU) and
+              TCGplayer (US). Vanilla JS frontend with serverless functions
               proxying the upstream APIs.
             </p>
             <ul class="project__tags">
@@ -164,7 +185,25 @@
         </article>
 
         <article class="project">
-          <div class="project__no">04</div>
+          <div class="project__no">05</div>
+          <div class="project__body">
+            <h3 class="project__title">TCG Card Recognizer</h3>
+            <p class="project__desc">
+              A Python package that identifies trading cards from images. It compares perceptual hashes against a bundled SQLite database, so developers can match cards offline without setting up a database.
+            </p>
+            <ul class="project__tags">
+              <li>Python</li>
+              <li>SQLite</li>
+              <li>Perceptual hashing</li>
+            </ul>
+            <div class="project__links">
+              <a href="https://github.com/FirstLight1/tcg-card-recognizer" target="_blank" rel="noopener">Source <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="project__no">06</div>
           <div class="project__body">
             <h3 class="project__title">Urban Greenery Analysis — Trnava</h3>
             <p class="project__award">
@@ -204,7 +243,7 @@
           and add a one-line project description to the GitHub repo.
 
         <article class="project">
-          <div class="project__no">05</div>
+          <div class="project__no">07</div>
           <div class="project__body">
             <h3 class="project__title">Instagram DM Filter</h3>
             <p class="project__desc">
@@ -245,6 +284,9 @@
       <section class="section" aria-labelledby="skills-heading">
         <h2 id="skills-heading" class="section__head">Skills</h2>
         <ul class="skills">
+          <li>TypeScript</li>
+          <li>Rust</li>
+          <li>Tauri</li>
           <li>JavaScript</li>
           <li>Node.js</li>
           <li>Python</li>

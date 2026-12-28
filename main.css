@@ -455,6 +455,10 @@ a:focus-visible {
   .project__no {
     padding-top: 0;
   }
+  .contact a {
+    min-width: 0;
+    width: fit-content;
+  }
   .contact li,
   .bio__details li {
     grid-template-columns: 1fr;
